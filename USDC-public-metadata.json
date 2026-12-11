@@ -1,5 +1,5 @@
 {
-  "name": "USDC",
-  "symbol": "USDC",
+  "name": "PUSDC",
+  "symbol": "PUSDC",
   "description": "An independently issued SPL token on Solana. Not affiliated with Circle or USDC. No guaranteed USD peg or redemption."
 }
